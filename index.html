@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ossuary Crucible</title>
+    <meta name="theme-color" content="#121212">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="icon" href="icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="header">
+            <button id="btn-new-game">New Game</button>
+            <button id="btn-continue">Continue</button>
+            <button id="btn-restart">Restart</button>
+            <button id="btn-status">Status</button>
+            <button id="btn-inventory">Inventory</button>
+        </div>
+        
+        <div id="status-panel" class="panel hidden">
+            <h3>Status</h3>
+            <div id="status-content"></div>
+            <button class="close-panel">Close</button>
+        </div>
+
+        <div id="inventory-panel" class="panel hidden">
+            <h3>Inventory</h3>
+            <div class="tabs">
+                <button class="tab-btn active" data-tab="wearables">Wearables</button>
+                <button class="tab-btn" data-tab="weapons">Weapons</button>
+                <button class="tab-btn" data-tab="consumables">Consumables</button>
+                <button class="tab-btn" data-tab="enhancers">Enhancers</button>
+            </div>
+            <div id="inventory-content"></div>
+            <button class="close-panel">Close</button>
+        </div>
+
+        <div id="chat-log"></div>
+        <div id="choice-area"></div>
+    </div>
+    <script src="ink.min.js"></script>
+    <script src="story_content.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

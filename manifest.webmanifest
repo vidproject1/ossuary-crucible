@@ -1,0 +1,19 @@
+{
+  "name": "Ossuary Crucible",
+  "short_name": "Ossuary",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#121212",
+  "theme_color": "#121212",
+  "description": "A chat-based text adventure in The Ossuary Crucible.",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
